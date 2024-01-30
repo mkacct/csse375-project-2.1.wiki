@@ -52,3 +52,7 @@ The user starts the program with a path to a directory containing Java `.class` 
 * Non-technical constraints
     * Due 2024-02-19
     * Time management by the 3 developers
+
+# Reference Arhitecture
+
+Rich Client Application
