@@ -2,7 +2,13 @@
 
 `<command to run LinterProject> <classdir> [<config>]`
 
+* `<command to run LinterProject>`: The call to `java` to run the `presentation.Main` class
+* `<classdir>`: Path to the directory containing the `.class` files to be linted
+* `[<config>]`: Optional path to a JSON configuration file
+
 ## Check runner configuration
+
+These are global configuration properties used by the check runner.
 
 | Name                 | Type      | Description                                                                                                    |
 |----------------------|-----------|----------------------------------------------------------------------------------------------------------------|
