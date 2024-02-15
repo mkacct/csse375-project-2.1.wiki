@@ -6,19 +6,19 @@
 
 | Name                    | Type       | Description                                                                                      |
 |-------------------------|------------|--------------------------------------------------------------------------------------------------|
-| `package`               | `String`   | One of the NamingConvention values. The Convention to use.                    |
-| `class` | `String`   |  No input defaults to standard convention. Invalid input defaults to ANY.                         |
-| `interface`   | `String` |   |
-| `abstract`   | `String` |     |
-| `enum`   | `String` |     |
-| `field`   | `String` |      |
-| `method`   | `String` |   |
-| `constant`   | `String` |     |
-| `enumConstant`   | `String` |    |
-| `localVar`   | `String` |      |
-| `methodParam`   | `String` |     |
-| `allowEmptyPackage`   | `boolean` |      Whether to allow empty package names, i.e. \"\". Defaults to false|
-| `maxLength`   | `int` | Maximum length. -1 for no max. Defaults to -1    |
+| `convPackage`               | `String`   | One of the NamingConvention values. The Convention to use.                    |
+| `convClass` | `String`   |  No input defaults to standard convention. Invalid input defaults to ANY.                         |
+| `convInterface`   | `String` |   |
+| `convabstract`   | `String` |     |
+| `convEnum`   | `String` |     |
+| `convField`   | `String` |      |
+| `convMethod`   | `String` |   |
+| `convConstant`   | `String` |     |
+| `convEnumConstant`   | `String` |    |
+| `convLocalVar`   | `String` |      |
+| `convMethodParam`   | `String` |     |
+| `convAllowEmptyPackage`   | `boolean` |      Whether to allow empty package names, i.e. \"\". Defaults to false|
+| `convMaxLength`   | `int` | Maximum length. -1 for no max. Defaults to -1    |
 
 | NamingConvention values    |
 |----------------------------|
@@ -45,4 +45,4 @@ Looks at all of the
 * local variables
 * method Paramaters
 
-and raises a warning if the name is more than `maxLength` long, and if the name violates the specified naming convention. 
+and raises a warning if the name is more than `convMaxLength` long, and if the name violates the specified naming convention. 
