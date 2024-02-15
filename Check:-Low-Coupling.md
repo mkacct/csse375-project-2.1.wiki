@@ -6,11 +6,11 @@
 
 | Name                    | Type       | Description                                                                                      |
 |-------------------------|------------|--------------------------------------------------------------------------------------------------|
-| `maxInDegree`               | `int`   | Specifies the maximum In-Degree for a class. -1 for no max. Defaults to -1                    |
-| `maxOutDegree` | `int`   |  Specifies the maximum Out-Degree for a class. -1 for no max. Defaults to -1                    |
-| `ignorePackage`   | `String` |   Specifies a package to ignore in a check (for example, ignore the presentation layer). Defaults to `null`|
-| `cycles`   | `boolean` | Specifies whether to check for cycles. Defaults to true    |
-| `ignoreSelfCycles`   | `boolean` | Specifies whether Classes that reference themselves will be reported (cycles like A --> A). Defaults to true    |
+| `coupMaxInDegree`               | `int`   | Specifies the maximum In-Degree for a class. -1 for no max. Defaults to -1                    |
+| `coupMaxOutDegree` | `int`   |  Specifies the maximum Out-Degree for a class. -1 for no max. Defaults to -1                    |
+| `coupIgnorePackage`   | `String` |   Specifies a package to ignore in a check (for example, ignore the presentation layer). Defaults to `null`|
+| `coupCycles`   | `boolean` | Specifies whether to check for cycles. Defaults to true    |
+| `coupIgnoreSelfCycles`   | `boolean` | Specifies whether Classes that reference themselves will be reported (cycles like A --> A). Defaults to true    |
 
 
 ## Description
