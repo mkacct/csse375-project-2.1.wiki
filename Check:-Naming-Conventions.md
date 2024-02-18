@@ -45,4 +45,4 @@ Looks at all of the
 * local variables
 * method Parameters
 
-and raises a warning if the name is more than `convMaxLength` long, and if the name violates the specified naming convention. This is done by iterating through all classes, and for each class checking its name and iterating through its fields and methods. For each method it checks its Name, Parameters, and local variables for any naming violations.
+and raises a warning if the name is more than `convMaxLength` long, and if the name violates the specified naming convention. This is done by iterating through all classes, and for each class checking its name, package, and iterating through its fields and methods. For each method it checks its Name, Parameters, and local variables for any naming violations.
