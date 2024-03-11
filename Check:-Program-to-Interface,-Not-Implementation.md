@@ -1,6 +1,5 @@
-## Name
-
-`"programToInterface"`
+* Name: `"programToInterface"`
+* Default: **Enabled**
 
 ## Configuration
 
