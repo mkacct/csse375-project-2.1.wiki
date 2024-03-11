@@ -1,6 +1,5 @@
-## Name
-
-`"observerPattern"`
+* Name: `"observerPattern"`
+* Default: _Disabled_
 
 ## Configuration
 
