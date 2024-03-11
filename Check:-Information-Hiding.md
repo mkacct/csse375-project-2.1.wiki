@@ -1,7 +1,5 @@
-## Name
-
-`"informationHiding"`
-
+* Name: `"informationHiding"`
+* Default: **Enabled**
 
 ## Description
 
