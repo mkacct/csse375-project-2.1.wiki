@@ -1,6 +1,5 @@
-## Name
-
-`"namingConventions"`
+* Name: `"namingConventions"`
+* Default: **Enabled**
 
 ## Configuration
 
