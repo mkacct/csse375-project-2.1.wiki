@@ -1,6 +1,5 @@
-## Name
-
-`"plantUMLGenerator"`
+* Name: `"plantUMLGenerator"`
+* Default: _Disabled_
 
 ## Configuration
 
