@@ -1,6 +1,5 @@
-## Name
-
-`"strategyPattern"`
+* Name: `"strategyPattern"`
+* Default: _Disabled_
 
 ## Description
 
