@@ -1,6 +1,5 @@
-## Name
-
-`"unusedAbstractions"`
+* Name: `"unusedAbstractions"`
+* Default: **Enabled**
 
 ## Description
 
