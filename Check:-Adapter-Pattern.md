@@ -1,6 +1,5 @@
-## Name
-
-`"adapterPattern"`
+* Name: `"adapterPattern"`
+* Default: **Enabled**
 
 ## Configuration
 
