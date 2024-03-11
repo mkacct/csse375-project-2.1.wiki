@@ -1,6 +1,5 @@
-## Name
-
-`"lowCoupling"`
+* Name: `"lowCoupling"`
+* Default: **Enabled**
 
 ## Configuration
 
