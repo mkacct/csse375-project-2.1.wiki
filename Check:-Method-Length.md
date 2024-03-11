@@ -1,6 +1,5 @@
-## Name
-
-`"methodLength"`
+* Name: `"methodLength"`
+* Default: **Enabled**
 
 ## Configuration
 
