@@ -1,5 +1,7 @@
 # Architecture Drivers
 
+_Note: Constraints and requirements herein were applicable to the CSSE374 project._
+
 ## Design Purpose
 
 ### Project cycle
@@ -41,8 +43,6 @@ The user starts the program by passing a path to a directory containing Java `.c
         * One cursory style check
         * One principle check
         * One pattern check
-4. **Issues**
-    * _Pending_
 
 ## Constraints
 
