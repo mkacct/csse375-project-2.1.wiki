@@ -8,7 +8,7 @@
 | `convPackage`               | `String`   | One of the NamingConvention values. The Convention to use.                    |
 | `convClass` | `String`   |  No input defaults to standard convention. Invalid input defaults to ANY.                         |
 | `convInterface`   | `String` |   |
-| `convabstract`   | `String` |     |
+| `convAbstract`   | `String` |     |
 | `convEnum`   | `String` |     |
 | `convField`   | `String` |      |
 | `convMethod`   | `String` |   |
