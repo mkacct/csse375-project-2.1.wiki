@@ -16,3 +16,5 @@ The option to enable or disable a check is at the top of the respective check's 
 For string and integer properties, please note that you must click the checkbox to the left of the text field to enable the property before inputting a value. Uncheck the checkbox to unset the property (it will be removed from your configuration).
 
 The configuration file is stored as `.lpguiconfig.json` in your current working directory. This allows you to have different configurations for different projects. Be sure to launch the application from your project's root directory to ensure your configuration persists.
+
+A few advanced settings may not be editable using the GUI, and will require you to edit `.lpguiconfig` directly. Please see the [[CLI user guide|Getting Started: CLI]] for information on editing the configuration. Do not edit `.lpguiconfig.json` while the application is open (if you do your changes will be overwritten!).
