@@ -1,6 +1,6 @@
 This guide assumes that you are familiar with Java, and have a Java version of at least 11 installed on your computer already.
 
-You can get the latest version of the software from the [Releases page](https://github.com/mkacct/csse375-project-2.1/releases). There will be two downloads: one ending in `gui.jar` and one ending in `cli.jar`. It is up to your personal preference whether to use the GUI or the CLI.
+You can get the latest version of the software from the [Releases page](https://github.com/mkacct/csse375-project-2.1/releases). There will be two downloads: one ending in `gui.jar` and one ending in `cli.jar`. It is your personal preference whether to use the GUI or the CLI.
 
 Put the JAR file wherever you'd like, as long as you can invoke it from the command line. It might be most convenient just to put it in the root of your Java project.
 
