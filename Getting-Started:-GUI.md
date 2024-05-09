@@ -17,4 +17,4 @@ For string and integer properties, please note that you must click the checkbox 
 
 The configuration file is stored as `.lpguiconfig.json` in your current working directory. This allows you to have different configurations for different projects. Be sure to launch the application from your project's root directory to ensure your configuration persists.
 
-A few advanced settings may not be editable using the GUI, and will require you to edit `.lpguiconfig` directly. Please see the [[CLI user guide|Getting Started: CLI]] for information on editing the configuration. Do not edit `.lpguiconfig.json` while the application is open (if you do your changes will be overwritten!).
+A few advanced settings may not be editable using the GUI, and will require you to edit `.lpguiconfig` directly. Please see the [[CLI user guide|Getting Started: CLI]] for information on editing the configuration JSON file. Do not edit `.lpguiconfig.json` while the application is open (if you do your changes will be overwritten!).
