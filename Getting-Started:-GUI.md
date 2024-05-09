@@ -13,7 +13,7 @@ Click "Settings…" to edit your configuration.
 The "Settings applied to multiple checks" category contains settings used by more than one check.  
 The option to enable or disable a check is at the top of the respective check's section.
 
-For string and integer properties, please note that you must click the checkbox to the left of the text field to enable the property before inputting a value. Uncheck the checkbox to unset the property (it will be removed from your configuration).
+For string and integer properties, the checkbox to the left of the field represents whether the value will be set at all. Uncheck the checkbox to unset the property (it will be removed from your configuration, and the default behavior for that setting will be assumed).
 
 The configuration file is stored as `.lpguiconfig.json` in your current working directory. This allows you to have different configurations for different projects. Be sure to launch the application from your project's root directory to ensure your configuration persists.
 
