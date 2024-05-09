@@ -12,6 +12,8 @@ java -jar <path to jar>
 
 If you're using the GUI, its window should open. If you're using the CLI, it should print usage and version info.
 
+(If you're using the GUI, you might be able to open it just by double-clicking the JAR, depending on your computer's settings.)
+
 Now proceed to the Getting Started guide for either the [[GUI|Getting Started: GUI]] or the [[CLI|Getting Started: CLI]].
 
 ## Troubleshooting
