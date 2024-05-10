@@ -82,4 +82,4 @@ Open the file `src/main/java/config-spec.json`. The `sections` array has a coupl
 * `name`: Name of the setting, to be used as its key in `Configuration`. Required.
 * `type`: One of `"boolean"`, `"int"`, `"String"`, `"boolean[]"`, `"int[]"`, or `"String[]"`. Required.
 * `desc`: Plain English description to be displayed by the GUI. Optional.
-* `select`: If `type` is `"String"`, you may optionally specify a set of permitted values. Name it here, and add an entry for it to the `selects` object at the end of the file. The GUI will display it as a dropdown instead of a textbox.
+* `select`: If `type` is `"String"`, you may optionally specify a set of permitted values. Name it here, and add an entry for it to the `selects` object at the end of the file. The GUI will display the setting as a dropdown instead of a textbox.
