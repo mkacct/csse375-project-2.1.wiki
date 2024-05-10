@@ -49,7 +49,7 @@ Add your check to the array in an appropriate position.
 
 A couple properties are set through the constructor's `super` call:
 
-* The check's name is the first argument to `super`. It must be unique among all classes, and should be camelCase.
+* The check's name is the first argument to `super`. It must be unique among all checks/features, and should be camelCase.
 * With no further modification, the check is enabled by default. If your check is relatively niche and should not run for all users by default, you can make the check disabled by default by passing the value `false` as a 2nd argument to `super`.
 
 ## Execution
