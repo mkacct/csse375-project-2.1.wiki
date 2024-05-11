@@ -62,7 +62,7 @@ for (ClassData classData : classes) {
 }
 ```
 
-Within the loop's body, you can analyze each `ClassData` (which may be a class, interface, or enum) from the input codebase. `ClassData` and the rest of the `domain.javadata` package provide a powerful API for you to analyze Java bytecode; take a look at the interfaces in the `domain.javadata` to discover what functionality is available. You should not need to directly invoke the ASM library.
+Within the loop's body, you can analyze each `ClassData` (which may be a class, interface, or enum) from the input codebase. `ClassData` and the rest of the `domain.javadata` package provide a powerful API for you to analyze Java bytecode; take a look at the interfaces in the `domain.javadata` package to discover what functionality is available. You should not need to directly invoke the ASM library.
 
 ## Configuration
 
