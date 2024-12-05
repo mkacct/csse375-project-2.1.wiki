@@ -39,7 +39,7 @@ As described on the [[general configuration]] page, you can set the `skipUnmarke
 }
 ```
 
-You can customize check-specific properties in the exact same manner. For example, say you want the Naming Conventions check to validate a max length of 20 characters for names. The [[Naming Conventions|Check: Naming Conventions]] reference established this as an integer property named `convMaxLength`. So, you could add that property to your configuration like this:
+You can customize check-specific properties in the exact same manner. For example, say you want the Naming Conventions check to validate a max length of 20 characters for names. The [[Naming Conventions|Check: Naming Conventions]] reference establishes this as an integer property named `convMaxLength`. So, you could add that property to your configuration like this:
 
 ```json
 {
